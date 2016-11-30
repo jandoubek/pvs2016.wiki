@@ -1,3 +1,5 @@
+Importování formátovacích pravidel: File -> Import Settings... a vybrat cestu k "codeStyle.jar"
+
 Co je potřeba nainstalovat:
 * **Git**
 * **IntelliJ Idea + Android plugin** nebo **Android Studio**
