@@ -1,4 +1,4 @@
-Importování formátovacích pravidel: File -> Import Settings... a vybrat cestu k "codeStyle.jar"
+**Importování formátovacích pravidel: File -> Import Settings... a vybrat cestu k "codeStyle.jar"**
 
 Co je potřeba nainstalovat:
 * **Git**
