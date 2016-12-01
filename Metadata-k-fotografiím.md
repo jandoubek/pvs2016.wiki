@@ -18,14 +18,14 @@ Nejjednodušší asi bude to vysvětlit na příkladu:
 Mějme fotografii uloženou v souboru `test.jpg` s identifikátorem `test` a tagy `tag1`, `tag2` a `tag3` pořízenou 11. prosince 2016 v 9:42 [SEČ](https://cs.wikipedia.org/wiki/St%C5%99edoevropsk%C3%BD_%C4%8Das) v Praze, pak příslušný soubor `test.json` by měl vypadat takto:
 
     [
-      {
-        "uid": "test",
-        "path": "test.jpg",
-        "tags": [
-            "tag1",
-            "tag2",
-            "tag3"
-        ],
-        "timestamp": "2016-12-11T09:42"
-      }
+        {
+            "uid": "test",
+            "path": "test.jpg",
+            "tags": [
+                "tag1",
+                "tag2",
+                "tag3"
+            ],
+            "timestamp": "2016-12-11T09:42"
+        }
     ]
