@@ -19,7 +19,7 @@ Mějme fotografii uloženou v souboru `test.jpg` s identifikátorem `test` a tag
 
     [
         {
-            "uid": "test",
+            "id": "test",
             "path": "test.jpg",
             "tags": [
                 "tag1",
