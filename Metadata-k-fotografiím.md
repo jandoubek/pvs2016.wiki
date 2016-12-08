@@ -18,7 +18,6 @@ Nejjednodušší asi bude to vysvětlit na příkladu:
 
 Mějme fotografii uloženou v souboru `test.jpg` s identifikátorem `test` a tagy `tag1`, `tag2` a `tag3` pořízenou 11. prosince 2016 v 9:42 [SEČ](https://cs.wikipedia.org/wiki/St%C5%99edoevropsk%C3%BD_%C4%8Das) v Praze, která je navíc členkou sérií `series1` na místě 2 a `series2` na místě 42, pak příslušný soubor `test.json` by měl vypadat takto:
 
-    [
         {
             "id": "test",
             "path": "test.jpg",
@@ -39,4 +38,3 @@ Mějme fotografii uloženou v souboru `test.jpg` s identifikátorem `test` a tag
             ],
             "timestamp": "2016-12-11T09:42",
         }
-    ]
