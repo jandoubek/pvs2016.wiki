@@ -2,7 +2,7 @@
 * [Lukas] Export - zapojit
 * [Franta] Sdileni - intent (email, dropbox ...)
     * Udělat aktivitu s typy sdílení
-    * Vzít fotky z cache, vygenerovat PDF a nasdílet
+    * Vzít fotky z cache, vygenerovat PDF a nasdílet dle typu
 * [Martin] Galerie Prohlížení - čtení, studium
     * Editace sešitu
 * [Petr] Horni menu - vsude prepouzite
