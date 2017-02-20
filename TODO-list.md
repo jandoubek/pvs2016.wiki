@@ -1,9 +1,10 @@
 * zlepšit průchod aplikací
 * editace sešitů, včetně tagů, přeskládávání
+* automatizované testy UI, zvýšit test coverage
+* horní menu zobrazovat všude
 * lepší filtrování při vyhledávání
+* zpracování obrazu (statické a případně dynamické) - otáčení, ořezávání, úprava kontrastu, vše buď automaticky, či manuálně
+
+* dokumentace (javadoc, uživatelská)
 * přidat obsah do globálního nastavení (úpravy grafického rozhraní)
 * nastavení minify strategie pro build
-* automatizované testy UI, zvýšit test coverage
-* zpracování obrazu (statické a případně dynamické) - otáčení, ořezávání, úprava kontrastu, vše buď automaticky, či manuálně
-* horní menu zobrazovat všude
-* dokumentace (javadoc, uživatelská)
