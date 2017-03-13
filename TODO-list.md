@@ -1,10 +1,13 @@
+seřazeno podle priority:
 * zlepšit průchod aplikací - basically done
 * build agent
 * editace sešitů, včetně tagů, přeskládávání
 
+***
 
 * nový datový model + databáze
 
+***
 
 * automatizované testy UI, zvýšit test coverage
 * horní menu zobrazovat všude
