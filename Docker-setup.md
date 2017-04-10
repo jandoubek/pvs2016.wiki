@@ -1,4 +1,13 @@
-TODO complete instalation description
+### Docker commands for building images:
+
+docker pull jetbrains/teamcity-server
+
+docker build -t teamcity-docker-agent-android-base:0.1 .
+
+docker build -t teamcity-docker-agent-android:0.1 .
+
+
+### Docker commands for running images:
 
 **Server**
 
