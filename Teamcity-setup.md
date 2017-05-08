@@ -33,3 +33,13 @@ Custom Script:
 #!/bin/bash
 adb kill-server
 ```
+
+# Build features
+### XML report processing
+Report type: Ant JUnit
+
+Monitoring rules:
+```
+app/build/outputs/androidTest-results/connected/*.xml
+app/build/test-results/**/*.xml
+```
