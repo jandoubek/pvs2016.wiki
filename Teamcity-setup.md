@@ -2,11 +2,13 @@
 
 ### Gradle
 Runner type: Gradle
+
 Gradle tasks: clean build connectedAndroidTest assemble
 
 
 ### Running Emulator
 Runner type: Command Line
+
 Custom Script:
 ```
 #!/bin/bash
@@ -25,6 +27,7 @@ adb shell input keyevent 82
 ```
 ### Terminate adb server
 Runner type: Command Line
+
 Custom Script:
 ```
 #!/bin/bash
