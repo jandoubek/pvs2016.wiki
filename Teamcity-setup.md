@@ -43,3 +43,6 @@ Monitoring rules:
 app/build/outputs/androidTest-results/connected/*.xml
 app/build/test-results/**/*.xml
 ```
+# General settings
+### Artifacts export
+Artifact paths: `+:**/*.apk`
