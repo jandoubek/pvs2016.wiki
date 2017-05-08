@@ -8,7 +8,8 @@ Gradle tasks: clean build connectedAndroidTest assemble
 ### Running Emulator
 Runner type: Command Line
 Custom Script:
-```#!/bin/bash
+```
+#!/bin/bash
 emulator64-arm -avd emulator64 -no-skin -no-audio -no-window -verbose -sdcard myCard.img &
 adb wait-for-device
 
@@ -25,6 +26,7 @@ adb shell input keyevent 82
 ### Terminate adb server
 Runner type: Command Line
 Custom Script:
-```#!/bin/bash
+```
+#!/bin/bash
 adb kill-server
 ```
