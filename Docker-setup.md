@@ -1,3 +1,7 @@
+### Docker compose
+
+docker-compose -f server-compose.yml up -d
+
 ### Docker commands for building images:
 
 docker pull jetbrains/teamcity-server
