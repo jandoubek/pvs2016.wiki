@@ -1,4 +1,6 @@
-~~### Docker compose
+### Deprecated
+
+### Docker compose
 
 docker-compose -f server-compose.yml up -d
 
@@ -23,4 +25,4 @@ docker run -it --link teamcity-server-instance -e SERVER_URL="teamcity-server-in
 
 
 **Run bash in container**
-docker exec -i -t "unique_part_of_id" /bin/bash~~
+docker exec -i -t "unique_part_of_id" /bin/bash
